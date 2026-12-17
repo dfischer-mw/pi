@@ -116,6 +116,8 @@ const PROVIDER_MODEL_PAIRS: ProviderModelPair[] = [
 	{ provider: "meta", model: "muse-spark-1.3", label: "meta-muse-spark-1.3" },
 	// Mistral
 	{ provider: "mistral", model: "mistral-medium-latest", label: "mistral-medium" },
+	// mittwald AI Hosting
+	{ provider: "mittwald", model: "DeepSeek-V4.1-Flash-1214", label: "mittwald-deepseek-v4.1-flash" },
 	// MiniMax
 	{ provider: "minimax", model: "MiniMax-M2.7", label: "minimax-m2.7" },
 	{ provider: "minimax-cn", model: "MiniMax-M2.7", label: "minimax-m2.7" },

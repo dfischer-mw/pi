@@ -22,6 +22,7 @@ import { META_CLASSIFIER_MODELS, META_IMAGE_MODELS, META_MODELS } from "./provid
 import { MINIMAX_CLASSIFIER_MODELS, MINIMAX_IMAGE_MODELS, MINIMAX_MODELS } from "./providers/minimax.models.ts";
 import { MINIMAX_CN_CLASSIFIER_MODELS, MINIMAX_CN_IMAGE_MODELS, MINIMAX_CN_MODELS } from "./providers/minimax-cn.models.ts";
 import { MISTRAL_CLASSIFIER_MODELS, MISTRAL_IMAGE_MODELS, MISTRAL_MODELS } from "./providers/mistral.models.ts";
+import { MITTWALD_CLASSIFIER_MODELS, MITTWALD_IMAGE_MODELS, MITTWALD_MODELS } from "./providers/mittwald.models.ts";
 import { MOONSHOTAI_CLASSIFIER_MODELS, MOONSHOTAI_IMAGE_MODELS, MOONSHOTAI_MODELS } from "./providers/moonshotai.models.ts";
 import { MOONSHOTAI_CN_CLASSIFIER_MODELS, MOONSHOTAI_CN_IMAGE_MODELS, MOONSHOTAI_CN_MODELS } from "./providers/moonshotai-cn.models.ts";
 import { NVIDIA_CLASSIFIER_MODELS, NVIDIA_IMAGE_MODELS, NVIDIA_MODELS } from "./providers/nvidia.models.ts";
@@ -68,6 +69,7 @@ export const MODELS: {
 	readonly "minimax": typeof MINIMAX_MODELS;
 	readonly "minimax-cn": typeof MINIMAX_CN_MODELS;
 	readonly "mistral": typeof MISTRAL_MODELS;
+	readonly "mittwald": typeof MITTWALD_MODELS;
 	readonly "moonshotai": typeof MOONSHOTAI_MODELS;
 	readonly "moonshotai-cn": typeof MOONSHOTAI_CN_MODELS;
 	readonly "nvidia": typeof NVIDIA_MODELS;
@@ -113,6 +115,7 @@ export const MODELS: {
 	"minimax": MINIMAX_MODELS,
 	"minimax-cn": MINIMAX_CN_MODELS,
 	"mistral": MISTRAL_MODELS,
+	"mittwald": MITTWALD_MODELS,
 	"moonshotai": MOONSHOTAI_MODELS,
 	"moonshotai-cn": MOONSHOTAI_CN_MODELS,
 	"nvidia": NVIDIA_MODELS,
@@ -160,6 +163,7 @@ export const IMAGE_MODELS: {
 	readonly "minimax": typeof MINIMAX_IMAGE_MODELS;
 	readonly "minimax-cn": typeof MINIMAX_CN_IMAGE_MODELS;
 	readonly "mistral": typeof MISTRAL_IMAGE_MODELS;
+	readonly "mittwald": typeof MITTWALD_IMAGE_MODELS;
 	readonly "moonshotai": typeof MOONSHOTAI_IMAGE_MODELS;
 	readonly "moonshotai-cn": typeof MOONSHOTAI_CN_IMAGE_MODELS;
 	readonly "nvidia": typeof NVIDIA_IMAGE_MODELS;
@@ -205,6 +209,7 @@ export const IMAGE_MODELS: {
 	"minimax": MINIMAX_IMAGE_MODELS,
 	"minimax-cn": MINIMAX_CN_IMAGE_MODELS,
 	"mistral": MISTRAL_IMAGE_MODELS,
+	"mittwald": MITTWALD_IMAGE_MODELS,
 	"moonshotai": MOONSHOTAI_IMAGE_MODELS,
 	"moonshotai-cn": MOONSHOTAI_CN_IMAGE_MODELS,
 	"nvidia": NVIDIA_IMAGE_MODELS,
@@ -252,6 +257,7 @@ export const CLASSIFIER_MODELS: {
 	readonly "minimax": typeof MINIMAX_CLASSIFIER_MODELS;
 	readonly "minimax-cn": typeof MINIMAX_CN_CLASSIFIER_MODELS;
 	readonly "mistral": typeof MISTRAL_CLASSIFIER_MODELS;
+	readonly "mittwald": typeof MITTWALD_CLASSIFIER_MODELS;
 	readonly "moonshotai": typeof MOONSHOTAI_CLASSIFIER_MODELS;
 	readonly "moonshotai-cn": typeof MOONSHOTAI_CN_CLASSIFIER_MODELS;
 	readonly "nvidia": typeof NVIDIA_CLASSIFIER_MODELS;
@@ -297,6 +303,7 @@ export const CLASSIFIER_MODELS: {
 	"minimax": MINIMAX_CLASSIFIER_MODELS,
 	"minimax-cn": MINIMAX_CN_CLASSIFIER_MODELS,
 	"mistral": MISTRAL_CLASSIFIER_MODELS,
+	"mittwald": MITTWALD_CLASSIFIER_MODELS,
 	"moonshotai": MOONSHOTAI_CLASSIFIER_MODELS,
 	"moonshotai-cn": MOONSHOTAI_CN_CLASSIFIER_MODELS,
 	"nvidia": NVIDIA_CLASSIFIER_MODELS,

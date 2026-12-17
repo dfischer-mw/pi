@@ -73,6 +73,7 @@ Unified LLM API with provider collections, automatic auth resolution, token and 
 - **Google**
 - **Vertex AI** (Gemini via Vertex AI)
 - **Mistral**
+- **mittwald AI Hosting** (API key, models discovered from `GET /v1/models`)
 - **Groq**
 - **Cerebras**
 - **Cloudflare AI Gateway**
@@ -371,7 +372,7 @@ await models.refresh();                            // refresh all providers conc
 const fresh = models.getModel('llamacpp', 'qwen3-30b');
 ```
 
-Static built-in providers are no-ops for `refresh()`. Radius is both static and dynamic: it ships the public `radius.pi.dev` catalog for synchronous API lookup, then overlays cached and freshly fetched `/v1/config` models when refreshed with configured auth. See [createProvider()](#createprovider) for building a dynamic provider.
+Static built-in providers are no-ops for `refresh()`. mittwald AI Hosting is static and dynamic too: it ships a fallback catalog, and when refreshed with an API key it replaces it with the chat models listed by `GET /v1/models` (embedding, rerank and audio models and the OCR-only `GLM-OCR` are left out; limits come from the endpoint, capabilities from the shipped catalog for known ids). Radius is both static and dynamic: it ships the public `radius.pi.dev` catalog for synchronous API lookup, then overlays cached and freshly fetched `/v1/config` models when refreshed with configured auth. See [createProvider()](#createprovider) for building a dynamic provider.
 
 ## Auth
 
@@ -503,6 +504,7 @@ Built-in providers resolve these env vars (Node.js; in browsers pass `apiKey` ex
 | Google | `GEMINI_API_KEY` |
 | Vertex AI | `GOOGLE_CLOUD_API_KEY` or `GOOGLE_CLOUD_PROJECT` (or `GCLOUD_PROJECT`) + `GOOGLE_CLOUD_LOCATION` + ADC |
 | Mistral | `MISTRAL_API_KEY` |
+| mittwald AI Hosting | `MITTWALD_API_KEY` |
 | Groq | `GROQ_API_KEY` |
 | Cerebras | `CEREBRAS_API_KEY` |
 | Cloudflare AI Gateway | `CLOUDFLARE_API_KEY` + `CLOUDFLARE_ACCOUNT_ID` + `CLOUDFLARE_GATEWAY_ID` |

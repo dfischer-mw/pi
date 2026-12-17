@@ -115,6 +115,7 @@ export type KnownProvider =
 	| "zai"
 	| "zai-coding-cn"
 	| "mistral"
+	| "mittwald"
 	| "minimax"
 	| "minimax-cn"
 	| "moonshotai"

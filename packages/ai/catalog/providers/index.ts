@@ -22,6 +22,7 @@ import meta from "./meta.ts";
 import minimax from "./minimax.ts";
 import minimaxCn from "./minimax-cn.ts";
 import mistral from "./mistral.ts";
+import mittwald from "./mittwald.ts";
 import moonshotai from "./moonshotai.ts";
 import moonshotaiCn from "./moonshotai-cn.ts";
 import nvidia from "./nvidia.ts";
@@ -68,6 +69,7 @@ export const PROVIDERS: readonly ProviderDefinition[] = [
 	minimaxCn,
 	minimax,
 	mistral,
+	mittwald,
 	moonshotaiCn,
 	moonshotai,
 	nvidia,

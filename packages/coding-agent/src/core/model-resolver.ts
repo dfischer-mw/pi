@@ -38,6 +38,7 @@ export const defaultModelPerProvider: Partial<Record<KnownProvider, string>> = {
 	zai: "glm-5.3",
 	"zai-coding-cn": "glm-5.3",
 	mistral: "mistral-medium-latest",
+	mittwald: "DeepSeek-V4.1-Flash-1214",
 	minimax: "MiniMax-M3",
 	"minimax-cn": "MiniMax-M3",
 	moonshotai: "kimi-k2.7-code",
